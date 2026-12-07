@@ -5,8 +5,13 @@
 @font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url(../fuentes/atkinson-hyperlegible-700.woff2) format("woff2"); }
 
 :root {
-  --tinta: #1F2A6B; --amarillo: #FFCB2E; --celeste: #DDE3F7; --fondo: #F7F8FD; --texto: #141A3D;
-  --suave: #545B7C; --linea: #C9CFE6; --perdida: #C2371F; --hallazgo: #0A7350; --avistamiento: #5A45B8;
+  /* Colores del tema claro de la app (Nuevo diseño, tokens Material 3). */
+  --tinta: #1F2A6B; --amarillo: #FFCB2E; --celeste: #DDE3F7; --fondo: #F8F9FC; --texto: #161A33;
+  --suave: #464B66; --linea: #C6CADB; --superficie: #FFFFFF; --superficie-baja: #F1F3F9; --superficie-media: #EBEEF6;
+  --perdida: #B83220; --hallazgo: #0A7350; --avistamiento: #5A45B8;
+  --perdida-fondo: #FBE3DD; --hallazgo-fondo: #D5EFE3; --avistamiento-fondo: #E7E2F8;
+  /* Formas: 12 tarjetas, 16 paneles, 28 hojas; los botones son píldoras. */
+  --r-medio: 12px; --r-grande: 16px; --r-extra: 28px;
   --titulos: Archivo, "Arial Black", Arial, sans-serif;
   --cuerpo: "Atkinson Hyperlegible", Verdana, Arial, sans-serif;
   color-scheme: light;
@@ -39,11 +44,11 @@ main:focus { outline: none; }
 .cuerpo { fill: var(--tinta); }
 .puerta { fill: var(--fondo); }
 
-.boton { min-height: 3.25rem; padding: .7rem 1.5rem; border: 2px solid var(--tinta); border-radius: 8px; background: var(--tinta); color: #fff; font-weight: 700; }
+.boton { min-height: 3.5rem; padding: .7rem 1.75rem; border: 2px solid var(--tinta); border-radius: 999px; background: var(--tinta); color: #fff; font-weight: 700; }
 .boton { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 .boton:hover { background: #141C4D; border-color: #141C4D; }
-.boton.chico { min-height: 2.75rem; padding: .4rem 1.1rem; }
-.boton.contorno { background: transparent; color: var(--tinta); }
+.boton.chico { min-height: 3rem; padding: .4rem 1.25rem; }
+.boton.contorno { background: transparent; color: var(--tinta); border-color: var(--suave); border-width: 1px; }
 .boton.contorno:hover { background: var(--celeste); border-color: var(--tinta); }
 .enlace { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; text-underline-offset: .25em; }
 .saltar { position: fixed; z-index: 20; left: 1rem; top: -6rem; padding: .8rem 1.2rem; background: var(--tinta); color: #fff; border-radius: 8px; }

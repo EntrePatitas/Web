@@ -56,5 +56,6 @@ EP.modelos.sitio = {
       { texto: 'Eliminar mi cuenta', href: 'eliminar-cuenta.html' },
     ],
     nota: 'Proyecto académico, AIEP San Fernando, 2026. Los animales, reportes y conversaciones que se muestran son ejemplos ficticios.',
+    creditos: 'Pantallas: capturas de EntrePatitas 1.0.0. Fotos de ejemplo de perros: A S M Jobaer, CC BY-SA 4.0; gata negra: CC0; vía Wikimedia Commons. Mapa: © colaboradores de OpenStreetMap.',
   },
 };

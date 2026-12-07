@@ -5,6 +5,7 @@ Landing page de EntrePatitas, aplicación para reportar perros y gatos perdidos,
 - **Descarga:** los botones «Descargar» bajan el APK de la última versión publicada en [Releases de EntrePatitas/App](https://github.com/EntrePatitas/App/releases/latest). Para publicar una versión nueva basta con crear otro release con un archivo llamado `entrepatitas.apk`; la página no necesita cambios.
 - **Eliminar cuenta:** `eliminar-cuenta.html` permite iniciar sesión (correo o Google) y borrar la cuenta con la Edge Function `eliminar-cuenta` de Supabase. Se borran la cuenta, los reportes, las fotos, las coincidencias, los chats, las denuncias y los dispositivos.
 - **Páginas legales y de contacto:** `privacidad.html`, `terminos.html` y `contacto.html` son páginas estáticas (sin JavaScript). El correo de contacto es entrepatitas2411@gmail.com.
+- **Diseño:** usa el diseño nuevo de la app (Material 3, identidad «Umbral»): mismos colores, botones tipo píldora, íconos Material Symbols Rounded y marcadores del mapa. Las pantallas de «Mírala por dentro» son capturas reales de la versión 1.0.0, y el ejemplo de coincidencia es el de la prueba real (Canela, 94 %). Los créditos de las fotos de ejemplo (Wikimedia Commons) y del mapa (OpenStreetMap) están en el pie.
 - La página está pensada primero para celular (probada en 360, 390 y 768 px de ancho). Los datos de las pantallas de ejemplo son ficticios.
 
 ## Ver la página

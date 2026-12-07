@@ -1,12 +1,15 @@
-/* MODELO: pantallas de la app y cuál está seleccionada.
+/* MODELO: pantallas de la app (capturas reales de la versión 1.0.0) y cuál está seleccionada.
    Avisa a quien se suscriba cada vez que cambia la selección. */
 EP.modelos.pantallas = {
+  ancho: 540,
+  alto: 1212,
   lista: [
-    { id: 'mapa', titulo: 'Mapa', texto: 'Reportes cercanos, con filtros y radio de búsqueda.', alt: 'Mapa con una pérdida, un hallazgo y un avistamiento dentro de un radio de 2 km.' },
-    { id: 'publicar', titulo: 'Publicar', texto: 'Un paso a la vez, para avisar sin perder tiempo.', alt: 'Formulario para publicar un reporte.' },
-    { id: 'coincidencia', titulo: 'Coincidencia', texto: 'Los dos animales lado a lado y el porqué del puntaje.', alt: 'Comparación entre Canela y un hallazgo con 80 % de similitud.' },
-    { id: 'chat', titulo: 'Chat', texto: 'Coordina el encuentro sin compartir tu número.', alt: 'Conversación privada entre el dueño y quien encontró al animal.' },
-    { id: 'mis-reportes', titulo: 'Mis reportes', texto: 'Renueva, edita o marca el reencuentro.', alt: 'Lista de reportes propios con sus días restantes.' },
+    { id: 'mapa', titulo: 'Mapa', texto: 'Pérdidas, hallazgos y avistamientos cerca de ti, con filtros y radio.', alt: 'Mapa de San Fernando con zonas de reportes perdidos, encontrados y vistos, y el botón Publicar.' },
+    { id: 'detalle', titulo: 'Detalle', texto: 'Fotos, rasgos y la zona aproximada, nunca el punto exacto.', alt: 'Detalle de una gata negra encontrada, con su zona aproximada y sus rasgos.' },
+    { id: 'publicar', titulo: 'Publicar', texto: 'Un paso a la vez: qué pasó, fotos y rasgos, y el lugar.', alt: 'Primer paso para publicar: perdí a mi mascota, encontré un animal o vi un animal en la calle.' },
+    { id: 'coincidencia', titulo: 'Coincidencia', texto: 'Los dos animales lado a lado y el porqué del puntaje.', alt: 'Coincidencia de 94 % entre Canela y un hallazgo, con el puntaje de cada rasgo.' },
+    { id: 'chat', titulo: 'Chat', texto: 'Coordina el encuentro sin compartir tu número.', alt: 'Conversación privada entre el dueño de Canela y quien la encontró.' },
+    { id: 'mis-reportes', titulo: 'Mis reportes', texto: 'Tu perfil, tus reportes y los días que les quedan.', alt: 'Perfil con la lista de reportes propios.' },
   ],
   indice: 0,
   oyentes: [],

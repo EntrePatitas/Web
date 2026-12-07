@@ -7,8 +7,9 @@ EP.vistas.coincidencia = (c) => {
       <div>
         <h2 id="t-coincidencia">Podría ser ${c.mascota}</h2>
         <p class="bajada">Cada coincidencia muestra de dónde sale su puntaje. La app sugiere; el dueño confirma o descarta.</p>
-        <p class="total"><strong>${n(Math.round(c.total()))} %</strong> de similitud</p>
-        ${c.superaUmbral() ? `<p>Supera el ${c.umbral} %, así que la app avisa al dueño.</p>` : ''}
+        <ul class="par-fotos">${c.fotos.map((f) => `<li><img src="${f.src}" alt="${f.alt}" width="280" height="280" loading="lazy"><span>${f.pie}</span></li>`).join('')}</ul>
+        <p class="total"><strong>${n(Math.round(c.total()))} %</strong> de parecido</p>
+        <p>Encontrada ${c.distancia} de donde se perdió.${c.superaUmbral() ? ` Supera el ${c.umbral} %, así que la app avisa al dueño.` : ''}</p>
       </div>
       <dl class="barras">
         ${c.criterios.map((k) => `

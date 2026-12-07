@@ -4,4 +4,5 @@ EP.vistas.pie = (sitio) => `
     <img src="recursos/img/logo-negativo.svg" alt="${sitio.nombre}" width="191" height="40">
     <ul>${sitio.pie.enlaces.map((e) => `<li><a href="${e.href}">${e.texto}</a></li>`).join('')}</ul>
     <p>${sitio.pie.nota}</p>
+    <p class="creditos">${sitio.pie.creditos}</p>
   </div>`;

@@ -1,6 +1,6 @@
 /* VISTA: dibujos reutilizables de la identidad. */
 EP.vistas.iconos = (() => {
-  const linea = (d) => `<svg viewBox="0 0 24 24" class="icono" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  const m3 = (d) => `<svg viewBox="0 -960 960 960" class="icono" aria-hidden="true" fill="currentColor"><path d="${d}"/></svg>`;
   const perro = 'M12,91Q10 91 10,89L10,19.2Q10 17 11.91,18.09L21.4,23.51Q24 25 24,28L24,38Q24 41 27,41L46,41Q49 41 49,38L49,10.4Q49 8 50.75,9.64L63.54,21.63Q65 23 67,23L77,23Q82 23 85.5,26.5L86.88,27.88Q89 30 89,33L89,38Q89 42 85.84,44.46L83.16,46.54Q80 49 80,53L80,89Q80 91 78,91L60,91Q59 91 59,90L59,72.8Q59 72 58.42,71.44L45.86,59.33Q45 58.5 44.14,59.33L31.58,71.44Q31 72 31,72.8L31,90Q31 91 30,91ZM70 29.5a3.3 3.3 0 1 0 .01 0Z';
   const gato = 'M12,91Q10 91 10,89L10,30Q10 26 6.5,26L6,26Q3 26 3,23L3,16Q3 13 6,13L17,13Q23 13 23,19L23,37Q23 41 27,41L43,41Q46 41 46,38L46,10.4Q46 8 47.7,9.7L56.59,18.59Q58 20 60,20L74,20Q76 20 77.41,18.59L86.3,9.7Q88 8 88,10.4L88,37Q88 44 84,48L82.83,49.17Q80 52 80,56L80,89Q80 91 78,91L60,91Q59 91 59,90L59,72.8Q59 72 58.42,71.44L45.86,59.33Q45 58.5 44.14,59.33L31.58,71.44Q31 72 31,72.8L31,90Q31 91 30,91ZM59 30a3.3 3.3 0 1 0 .01 0ZM75 30a3.3 3.3 0 1 0 .01 0Z';
   const puerta = 'M31 91V72.6Q31 72 31.43 71.58L44.28 59.19Q45 58.5 45.72 59.19L58.57 71.58Q59 72 59 72.6V91Z';
@@ -8,16 +8,22 @@ EP.vistas.iconos = (() => {
   return {
     perro: (clase) => marca(perro, clase),
     gato: (clase) => marca(gato, clase),
-    zona: linea('<circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/><path d="M9 15v-4l3-2.5 3 2.5v4z"/>'),
-    chat: linea('<path d="M4 5h16v11H10l-4 4v-4H4z"/>'),
-    candado: linea('<rect x="5" y="11" width="14" height="9"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'),
-    bandera: linea('<path d="M6 21V4h12l-3 4 3 4H6"/>'),
-    menu: linea('<path d="M4 7h16M4 12h16M4 17h16"/>'),
-    /* Marcadores del mapa: cada tipo se distingue por forma, no solo por color. */
-    marcador: (tipo) => ({
-      perdida: '<svg viewBox="0 0 64 64" class="marcador" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#C2371F" fill-opacity=".14" stroke="#C2371F" stroke-width="2"/><circle cx="32" cy="32" r="17" fill="#C2371F"/><path d="M27 28a5 5 0 1 1 7 4.6c-1.6.8-2 1.6-2 3.4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="41" r="1.9" fill="#fff"/></svg>',
-      hallazgo: '<svg viewBox="0 0 64 64" class="marcador" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#0A7350" fill-opacity=".14" stroke="#0A7350" stroke-width="2"/><path d="M17 47V27l15-11 15 11v20z" fill="#0A7350"/><path d="M25 34l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-      avistamiento: '<svg viewBox="0 0 64 64" class="marcador" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#5A45B8" fill-opacity=".14" stroke="#5A45B8" stroke-width="2" stroke-dasharray="6 4"/><circle cx="32" cy="32" r="17" fill="#fff" stroke="#5A45B8" stroke-width="4" stroke-dasharray="6 3"/><path d="M21 32q11-13 22 0-11 13-22 0z" fill="none" stroke="#5A45B8" stroke-width="2.6"/><circle cx="32" cy="32" r="3.2" fill="#5A45B8"/></svg>',
-    })[tipo],
+    /* Íconos Material Symbols Rounded, los mismos de la app. */
+    zona: m3('M480-186q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 79q-14 0-28-5t-25-15q-65-60-115-117t-83.5-110.5q-33.5-53.5-51-103T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 45-17.5 94.5t-51 103Q698-301 648-244T533-127q-11 10-25 15t-28 5Zm0-453Zm0 80q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Z'),
+    chat: m3('m240-240-92 92q-19 19-43.5 8.5T80-177v-623q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240Zm-34-80h594v-480H160v525l46-45Zm-46 0v-480 480Z'),
+    candado: m3('M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm0-80h480v-400H240v400Zm240-120q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80ZM240-160v-400 400Z'),
+    bandera: m3('M280-400v240q0 17-11.5 28.5T240-120q-17 0-28.5-11.5T200-160v-600q0-17 11.5-28.5T240-800h287q14 0 25 9t14 23l10 48h184q17 0 28.5 11.5T800-680v320q0 17-11.5 28.5T760-320H553q-14 0-25-9t-14-23l-10-48H280Zm306 0h134v-240H543q-14 0-25-9t-14-23l-10-48H280v240h257q14 0 25 9t14 23l10 48Zm-86-160Z'),
+    menu: m3('M160-240q-17 0-28.5-11.5T120-280q0-17 11.5-28.5T160-320h640q17 0 28.5 11.5T840-280q0 17-11.5 28.5T800-240H160Zm0-200q-17 0-28.5-11.5T120-480q0-17 11.5-28.5T160-520h640q17 0 28.5 11.5T840-480q0 17-11.5 28.5T800-440H160Zm0-200q-17 0-28.5-11.5T120-680q0-17 11.5-28.5T160-720h640q17 0 28.5 11.5T840-680q0 17-11.5 28.5T800-640H160Z'),
+    /* Marcadores del mapa, iguales a los de la app: zona aproximada y un círculo con ícono.
+       Cada tipo se distingue también por su ícono y, el avistamiento, por su borde punteado. */
+    marcador: (tipo) => {
+      const c = { perdida: '#B83220', hallazgo: '#0A7350', avistamiento: '#5A45B8' }[tipo];
+      const borde = tipo === 'avistamiento' ? ' stroke-dasharray="5 4"' : '';
+      const forma = { hallazgo: 'M160-200v-360q0-19 8.5-36t23.5-28l240-180q21-16 48-16t48 16l240 180q15 11 23.5 28t8.5 36v360q0 33-23.5 56.5T720-120H600q-17 0-28.5-11.5T560-160v-200q0-17-11.5-28.5T520-400h-80q-17 0-28.5 11.5T400-360v200q0 17-11.5 28.5T360-120H240q-33 0-56.5-23.5T160-200Z', avistamiento: 'M480-320q75 0 127.5-52.5T660-500q0-75-52.5-127.5T480-680q-75 0-127.5 52.5T300-500q0 75 52.5 127.5T480-320Zm0-72q-45 0-76.5-31.5T372-500q0-45 31.5-76.5T480-608q45 0 76.5 31.5T588-500q0 45-31.5 76.5T480-392Zm0 192q-134 0-244.5-72T61-462q-5-9-7.5-18.5T51-500q0-10 2.5-19.5T61-538q64-118 174.5-190T480-800q134 0 244.5 72T899-538q5 9 7.5 18.5T909-500q0 10-2.5 19.5T899-462q-64 118-174.5 190T480-200Z' }[tipo];
+      const icono = tipo === 'perdida'
+        ? '<text x="32" y="39.5" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-weight="800" font-size="21" fill="#fff">?</text>'
+        : `<svg x="20.5" y="20.5" width="23" height="23" viewBox="0 -960 960 960"><path fill="#fff" d="${forma}"/></svg>`;
+      return `<svg viewBox="0 0 64 64" class="marcador" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="2"${borde}/><circle cx="32" cy="32" r="16.5" fill="${c}" stroke="#fff" stroke-width="3"/>${icono}</svg>`;
+    },
   };
 })();

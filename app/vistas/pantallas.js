@@ -11,9 +11,10 @@ EP.vistas.pantallas = {
               <b>${p.titulo}</b><span>${p.texto}</span>
             </button>`).join('')}
         </div>
+        <p class="pantalla-texto" aria-live="polite">${m.actual().texto}</p>
       </div>
       <div id="panel-pantalla" class="telefono" role="tabpanel" aria-labelledby="tab-${m.actual().id}" tabindex="0">
-        ${m.lista.map((p, i) => `<img src="recursos/img/pantalla-${p.id}.webp" alt="${p.alt}" width="648" height="1332" ${i === m.indice ? '' : 'hidden'}>`).join('')}
+        ${m.lista.map((p, i) => `<img src="recursos/img/pantalla-${p.id}.webp" alt="${p.alt}" width="${m.ancho}" height="${m.alto}" loading="${i === 0 ? 'eager' : 'lazy'}" ${i === m.indice ? '' : 'hidden'}>`).join('')}
       </div>
     </div>
   </section>`,
@@ -24,5 +25,8 @@ EP.vistas.pantallas = {
     });
     raiz.querySelectorAll('.telefono img').forEach((img, i) => { img.hidden = i !== m.indice; });
     raiz.querySelector('#panel-pantalla').setAttribute('aria-labelledby', `tab-${m.actual().id}`);
+    raiz.querySelector('.pantalla-texto').textContent = m.actual().texto;
+    // En celular las pestañas son chips con desplazamiento lateral: se muestra la elegida.
+    raiz.querySelector('[aria-selected=true]').scrollIntoView({ block: 'nearest', inline: 'nearest' });
   },
 };
