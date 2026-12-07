@@ -1,6 +1,12 @@
 /* MODELO: datos generales del sitio. */
 EP.modelos.sitio = {
   nombre: 'EntrePatitas',
+  // Enlaces reales. El APK se publica como release del repositorio de la app:
+  // "latest" apunta siempre a la versión más reciente.
+  enlaces: {
+    apk: 'https://github.com/EntrePatitas/App/releases/latest/download/entrepatitas.apk',
+    eliminarCuenta: 'eliminar-cuenta.html',
+  },
   menu: [
     { texto: 'Reportes', destino: 'reportes' },
     { texto: 'Cómo funciona', destino: 'como-funciona' },
@@ -30,6 +36,12 @@ EP.modelos.sitio = {
     titulo: '¿Lo viste pasar?',
     texto: 'Instala EntrePatitas y ayuda a que vuelva a casa. Gratis, para Android.',
     boton: 'Descargar para Android',
+    detalle: 'Android 8.0 o superior · 60 MB',
+    instalar: [
+      'Descarga el archivo desde el celular.',
+      'Ábrelo y, si Android lo pide, permite instalar apps de esta fuente.',
+      'Abre EntrePatitas y crea tu cuenta.',
+    ],
   },
   cuenta: {
     titulo: '¿Quieres eliminar tu cuenta?',
@@ -37,8 +49,6 @@ EP.modelos.sitio = {
     boton: 'Eliminar mi cuenta',
   },
   mensajes: {
-    descargar: 'La descarga todavía no está disponible.',
-    'eliminar-cuenta': 'La eliminación de cuenta todavía no está disponible en la web.',
     privacidad: 'La política de privacidad todavía no está publicada.',
     terminos: 'Los términos de uso todavía no están publicados.',
     contacto: 'El contacto todavía no está disponible.',
@@ -48,7 +58,7 @@ EP.modelos.sitio = {
       { texto: 'Política de privacidad', accion: 'privacidad' },
       { texto: 'Términos de uso', accion: 'terminos' },
       { texto: 'Contacto', accion: 'contacto' },
-      { texto: 'Eliminar mi cuenta', accion: 'eliminar-cuenta' },
+      { texto: 'Eliminar mi cuenta', href: 'eliminar-cuenta.html' },
     ],
     nota: 'Proyecto académico, AIEP San Fernando, 2026. Los animales, reportes y conversaciones que se muestran son ejemplos ficticios.',
   },

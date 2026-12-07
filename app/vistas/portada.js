@@ -6,7 +6,7 @@ EP.vistas.portada = (sitio, ic) => `
         <h1 id="t-portada">${sitio.portada.titulo}</h1>
         <p class="bajada">${sitio.portada.bajada}</p>
         <div class="acciones">
-          <button type="button" class="boton" data-accion="descargar">${sitio.portada.boton}</button>
+          <a class="boton" href="${sitio.enlaces.apk}" download>${sitio.portada.boton}</a>
           <a class="enlace" href="#como-funciona">${sitio.portada.enlace}</a>
         </div>
       </div>

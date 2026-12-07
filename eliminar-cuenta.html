@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eliminar mi cuenta | EntrePatitas</title>
+  <meta name="description" content="Elimina tu cuenta de EntrePatitas y todos tus datos: reportes, fotos, coincidencias y conversaciones.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F7F8FD">
+  <link rel="icon" href="recursos/img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="recursos/css/base.css">
+  <link rel="stylesheet" href="recursos/css/secciones.css">
+  <link rel="stylesheet" href="recursos/css/cuenta.css">
+
+  <script>window.EP = { modelos: {}, vistas: {}, controladores: {} };</script>
+  <!-- Cliente oficial de Supabase (inicio de sesión y llamada a la función). -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+
+  <!-- Modelo, vista y controlador de esta página -->
+  <script defer src="app/cuenta/modelo.js"></script>
+  <script defer src="app/cuenta/vista.js"></script>
+  <script defer src="app/cuenta/controlador.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+  <header class="encabezado">
+    <div class="ancho encabezado-fila">
+      <a class="logo" href="index.html"><img src="recursos/img/logo.svg" alt="EntrePatitas, volver al inicio" width="191" height="40"></a>
+      <a class="enlace" href="index.html">Volver al inicio</a>
+    </div>
+  </header>
+  <main id="contenido" class="cuenta-pagina" tabindex="-1">
+    <div class="ancho angosto">
+      <h1>Eliminar mi cuenta</h1>
+      <p class="bajada">Se borran de forma permanente tu cuenta, tus reportes, tus fotos, tus coincidencias y tus conversaciones.</p>
+      <div id="panel" class="panel" aria-live="polite"><p>Cargando…</p></div>
+    </div>
+  </main>
+  <footer class="pie">
+    <div class="ancho">
+      <img src="recursos/img/logo-negativo.svg" alt="EntrePatitas" width="191" height="40">
+      <p>Proyecto académico, AIEP San Fernando, 2026.</p>
+    </div>
+  </footer>
+  <noscript><div class="ancho sin-js"><p>Activa JavaScript para eliminar tu cuenta, o elimínala desde la app en Perfil → Eliminar cuenta.</p></div></noscript>
+</body>
+</html>

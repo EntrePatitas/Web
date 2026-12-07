@@ -1,0 +1,25 @@
+/* Página para eliminar la cuenta. */
+.cuenta-pagina { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.angosto { width: min(100% - 2.5rem, 36rem); }
+.cuenta-pagina h1 { font-size: clamp(2.2rem, 5vw, 3.25rem); }
+.panel { margin-top: 2rem; padding: clamp(1.25rem, 4vw, 2rem); background: #fff; border: 2px solid var(--linea); border-radius: 12px; }
+.panel h2 { font-size: 1.5rem; letter-spacing: 0; overflow-wrap: anywhere; }
+.panel > .boton, .panel .formulario { margin-top: 1.25rem; }
+.ancho-total { width: 100%; }
+.formulario { display: grid; gap: .4rem; }
+.formulario label { font-weight: 700; margin-top: .5rem; }
+.formulario input[type="email"], .formulario input[type="password"] { min-height: 3rem; padding: .5rem .8rem; border: 2px solid var(--linea); border-radius: 8px; font: inherit; background: var(--fondo); }
+.formulario input:focus-visible { border-color: var(--tinta); }
+.formulario .boton { margin-top: 1rem; }
+.casilla { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400 !important; }
+.casilla input { width: 1.3rem; height: 1.3rem; margin-top: .2rem; flex: none; accent-color: var(--perdida); }
+.separador { display: flex; align-items: center; gap: .8rem; margin-top: 1.25rem; color: var(--suave); font-size: 1rem; }
+.separador::before, .separador::after { content: ""; flex: 1; border-top: 1px solid var(--linea); }
+.lista-borrado { list-style: disc; padding-left: 1.4rem; margin-top: .6rem; }
+.lista-borrado li + li { margin-top: .2rem; }
+.error { color: var(--perdida); font-weight: 700; }
+.boton.peligro { background: var(--perdida); border-color: var(--perdida); }
+.boton.peligro:hover { background: #9E2C18; border-color: #9E2C18; }
+.boton:disabled { opacity: .45; cursor: not-allowed; }
+.enlace-boton { margin-top: 1rem; min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--tinta); text-decoration: underline; text-underline-offset: .25em; }
+.cuenta-pagina { min-height: calc(100vh - 12rem); }

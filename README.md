@@ -2,11 +2,13 @@
 
 Landing page de EntrePatitas, aplicación para reportar perros y gatos perdidos, encontrados y vistos en San Fernando.
 
-Es una versión para revisar el orden y el contenido: los botones de descarga, cuenta y enlaces legales solo muestran un aviso. Los datos de las pantallas son ficticios.
+- **Descarga:** los botones «Descargar» bajan el APK de la última versión publicada en [Releases de EntrePatitas/App](https://github.com/EntrePatitas/App/releases/latest). Para publicar una versión nueva basta con crear otro release con un archivo llamado `entrepatitas.apk`; la página no necesita cambios.
+- **Eliminar cuenta:** `eliminar-cuenta.html` permite iniciar sesión (correo o Google) y borrar la cuenta con la Edge Function `eliminar-cuenta` de Supabase. Se borran la cuenta, los reportes, las fotos, las coincidencias, los chats, las denuncias y los dispositivos.
+- Los enlaces de política de privacidad, términos de uso y contacto todavía muestran un aviso. Los datos de las pantallas de ejemplo son ficticios.
 
 ## Ver la página
 
-Abrir `index.html` en el navegador. No requiere instalación ni servidor.
+Publicada en https://entrepatitas.github.io/Web/. Para verla en local, abrir `index.html` en el navegador (no requiere instalación). El inicio de sesión con Google de `eliminar-cuenta.html` solo funciona desde la página publicada o desde `http://localhost:5500`, que son las direcciones autorizadas en Supabase.
 
 ## Organización (MVC)
 
@@ -20,7 +22,8 @@ Abrir `index.html` en el navegador. No requiere instalación ni servidor.
 - `index.html`: estructura base y carga de archivos.
 - `app/principal.js`: punto de entrada.
 - `app/controladores/pagina.js`: define el **orden de las secciones**.
-- `app/controladores/acciones.js`: botones provisionales.
+- `app/controladores/acciones.js`: avisos de los enlaces legales que aún no tienen página.
+- `eliminar-cuenta.html` y `app/cuenta/`: página para eliminar la cuenta (modelo, vista y controlador propios).
 - `app/modelos/sitio.js`: la mayoría de los textos.
 
 ## Tipografías

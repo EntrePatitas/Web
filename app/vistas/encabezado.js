@@ -5,6 +5,6 @@ EP.vistas.encabezado = (sitio, ic) => `
     <button type="button" class="boton-menu" aria-expanded="false" aria-controls="menu">${ic.menu}<span>Menú</span></button>
     <nav id="menu" class="menu" aria-label="Principal">
       ${sitio.menu.map((m) => `<a href="#${m.destino}">${m.texto}</a>`).join('')}
-      <button type="button" class="boton chico" data-accion="descargar">Descargar</button>
+      <a class="boton chico" href="${sitio.enlaces.apk}" download>Descargar</a>
     </nav>
   </div>`;

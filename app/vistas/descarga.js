@@ -5,7 +5,9 @@ EP.vistas.descarga = (sitio, ic) => `
       <div>
         <h2 id="t-descarga">${sitio.descarga.titulo}</h2>
         <p class="bajada">${sitio.descarga.texto}</p>
-        <button type="button" class="boton" data-accion="descargar">${sitio.descarga.boton}</button>
+        <a class="boton" href="${sitio.enlaces.apk}" download>${sitio.descarga.boton}</a>
+        <p class="descarga-detalle">${sitio.descarga.detalle}</p>
+        <ol class="descarga-pasos">${sitio.descarga.instalar.map((t) => `<li>${t}</li>`).join('')}</ol>
       </div>
       ${ic.gato('descarga-marca')}
     </div>
@@ -13,6 +15,6 @@ EP.vistas.descarga = (sitio, ic) => `
   <section id="cuenta" class="cuenta" aria-labelledby="t-cuenta">
     <div class="ancho cuenta-fila">
       <div><h2 id="t-cuenta">${sitio.cuenta.titulo}</h2><p>${sitio.cuenta.texto}</p></div>
-      <button type="button" class="boton contorno" data-accion="eliminar-cuenta">${sitio.cuenta.boton}</button>
+      <a class="boton contorno" href="${sitio.enlaces.eliminarCuenta}">${sitio.cuenta.boton}</a>
     </div>
   </section>`;

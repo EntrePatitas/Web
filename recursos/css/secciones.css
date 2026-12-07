@@ -72,6 +72,9 @@ h2 + .bajada { margin-top: 1.1rem; }
 .descarga-fila { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2rem; align-items: end; padding-top: clamp(3rem, 6vw, 5rem); }
 .descarga-fila > div { padding-bottom: clamp(3rem, 6vw, 5rem); }
 .descarga .boton { margin-top: 1.75rem; }
+.descarga-detalle { margin-top: .75rem; font-size: 1rem; font-weight: 700; }
+.descarga-pasos { list-style: decimal; padding-left: 1.4rem; margin-top: 1rem; max-width: 46ch; font-size: 1rem; }
+.descarga-pasos li + li { margin-top: .25rem; }
 .descarga-marca { width: min(100%, 20rem); justify-self: end; }
 .cuenta { padding-block: 3rem; }
 .cuenta h2 { font-size: 1.6rem; letter-spacing: 0; }
@@ -80,6 +83,7 @@ h2 + .bajada { margin-top: 1.1rem; }
 /* Pie */
 .pie { background: var(--tinta); color: #fff; padding-block: 3rem; }
 .pie ul { display: flex; flex-wrap: wrap; gap: .25rem 2rem; margin-block: 1.5rem 1rem; }
+.pie a { display: inline-flex; align-items: center; min-height: 2.75rem; color: #fff; text-underline-offset: .25em; }
 .pie button { min-height: 2.75rem; padding: 0; border: 0; background: none; color: #fff; text-decoration: underline; text-underline-offset: .25em; }
 .pie p { color: var(--celeste); }
 

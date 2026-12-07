@@ -40,6 +40,7 @@ main:focus { outline: none; }
 .puerta { fill: var(--fondo); }
 
 .boton { min-height: 3.25rem; padding: .7rem 1.5rem; border: 2px solid var(--tinta); border-radius: 8px; background: var(--tinta); color: #fff; font-weight: 700; }
+.boton { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 .boton:hover { background: #141C4D; border-color: #141C4D; }
 .boton.chico { min-height: 2.75rem; padding: .4rem 1.1rem; }
 .boton.contorno { background: transparent; color: var(--tinta); }
