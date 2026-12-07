@@ -4,7 +4,8 @@ Landing page de EntrePatitas, aplicación para reportar perros y gatos perdidos,
 
 - **Descarga:** los botones «Descargar» bajan el APK de la última versión publicada en [Releases de EntrePatitas/App](https://github.com/EntrePatitas/App/releases/latest). Para publicar una versión nueva basta con crear otro release con un archivo llamado `entrepatitas.apk`; la página no necesita cambios.
 - **Eliminar cuenta:** `eliminar-cuenta.html` permite iniciar sesión (correo o Google) y borrar la cuenta con la Edge Function `eliminar-cuenta` de Supabase. Se borran la cuenta, los reportes, las fotos, las coincidencias, los chats, las denuncias y los dispositivos.
-- Los enlaces de política de privacidad, términos de uso y contacto todavía muestran un aviso. Los datos de las pantallas de ejemplo son ficticios.
+- **Páginas legales y de contacto:** `privacidad.html`, `terminos.html` y `contacto.html` son páginas estáticas (sin JavaScript). El correo de contacto es entrepatitas2411@gmail.com.
+- La página está pensada primero para celular (probada en 360, 390 y 768 px de ancho). Los datos de las pantallas de ejemplo son ficticios.
 
 ## Ver la página
 
@@ -22,7 +23,6 @@ Publicada en https://entrepatitas.github.io/Web/. Para verla en local, abrir `in
 - `index.html`: estructura base y carga de archivos.
 - `app/principal.js`: punto de entrada.
 - `app/controladores/pagina.js`: define el **orden de las secciones**.
-- `app/controladores/acciones.js`: avisos de los enlaces legales que aún no tienen página.
 - `eliminar-cuenta.html` y `app/cuenta/`: página para eliminar la cuenta (modelo, vista y controlador propios).
 - `app/modelos/sitio.js`: la mayoría de los textos.
 

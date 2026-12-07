@@ -48,16 +48,11 @@ EP.modelos.sitio = {
     texto: 'Se borran tus reportes, fotos, coincidencias y chats.',
     boton: 'Eliminar mi cuenta',
   },
-  mensajes: {
-    privacidad: 'La política de privacidad todavía no está publicada.',
-    terminos: 'Los términos de uso todavía no están publicados.',
-    contacto: 'El contacto todavía no está disponible.',
-  },
   pie: {
     enlaces: [
-      { texto: 'Política de privacidad', accion: 'privacidad' },
-      { texto: 'Términos de uso', accion: 'terminos' },
-      { texto: 'Contacto', accion: 'contacto' },
+      { texto: 'Política de privacidad', href: 'privacidad.html' },
+      { texto: 'Términos de uso', href: 'terminos.html' },
+      { texto: 'Contacto', href: 'contacto.html' },
       { texto: 'Eliminar mi cuenta', href: 'eliminar-cuenta.html' },
     ],
     nota: 'Proyecto académico, AIEP San Fernando, 2026. Los animales, reportes y conversaciones que se muestran son ejemplos ficticios.',

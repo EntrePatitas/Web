@@ -1,0 +1,36 @@
+/* Páginas de texto: política de privacidad, términos de uso y contacto. */
+.documento { padding-block: clamp(2.5rem, 7vw, 5rem); min-height: calc(100vh - 12rem); }
+.angosto { width: min(100% - 2.5rem, 44rem); }
+.documento h1 { font-size: clamp(2.2rem, 7vw, 3.25rem); }
+.documento .bajada { max-width: none; }
+.fecha { color: var(--suave); font-size: 1rem; }
+.documento section { margin-top: 2.5rem; scroll-margin-top: 5.5rem; }
+.documento section h2 { font-size: clamp(1.4rem, 4.5vw, 1.75rem); letter-spacing: 0; }
+.documento section ul { list-style: disc; padding-left: 1.3rem; margin-top: .6rem; }
+.documento section li + li { margin-top: .35rem; }
+.documento p { max-width: none; }
+.documento a { overflow-wrap: anywhere; }
+
+/* Índice de la página */
+.indice { margin-top: 2rem; padding: 1.25rem 1.5rem; background: #fff; border: 2px solid var(--linea); border-radius: 12px; }
+.indice > p { margin: 0; font-weight: 700; color: var(--tinta); }
+.indice ol { list-style: decimal; padding-left: 1.3rem; margin-top: .5rem; columns: 2; column-gap: 2rem; }
+.indice li { break-inside: avoid; }
+.indice a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* Contacto */
+.correo-principal { margin-top: 2rem; padding: clamp(1.25rem, 5vw, 2rem); background: var(--amarillo); border-radius: 12px; }
+.correo-principal p { margin: 0; }
+.correo { display: inline-flex; align-items: center; min-height: 2.75rem; margin-block: .35rem .6rem; font-family: var(--titulos); font-weight: 800; font-size: clamp(1.15rem, 5.2vw, 1.9rem); color: var(--tinta); overflow-wrap: anywhere; }
+.correo-principal .nota { font-size: 1rem; }
+.motivos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.motivos li { display: flex; flex-direction: column; align-items: flex-start; padding: 1.25rem; background: #fff; border: 2px solid var(--linea); border-radius: 12px; }
+.motivos h2 { font-size: 1.25rem; letter-spacing: 0; }
+.motivos p { flex: 1; font-size: 1rem; }
+.motivos .boton { margin-top: 1rem; }
+.aviso-urgente { padding: 1.25rem; border-left: 6px solid var(--perdida); background: #fff; border-radius: 0 12px 12px 0; }
+
+@media (max-width: 40rem) {
+  .indice ol { columns: 1; }
+  .motivos { grid-template-columns: 1fr; }
+}

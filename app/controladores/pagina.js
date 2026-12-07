@@ -22,7 +22,6 @@ EP.controladores.pagina = {
 
     c.menu.iniciar(encabezado);
     c.pantallas.iniciar(document.getElementById('app'), m.pantallas, v.pantallas);
-    c.acciones.iniciar(m.sitio, v.aviso);
 
     // Las secciones se crean después de cargar: se respeta el enlace con #ancla.
     if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
