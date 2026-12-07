@@ -12,7 +12,7 @@ EP.controladores.pagina = {
       v.portada(m.sitio, ic),
       v.reportes(m.reportes, ic),
       v.pasos(m.sitio),
-      v.coincidencia(m.coincidencia),
+      v.coincidencia(m.coincidencia, ic),
       v.pantallas.plantilla(m.pantallas),
       v.privacidad(m.sitio, ic),
       v.preguntas(m.preguntas),
@@ -21,6 +21,7 @@ EP.controladores.pagina = {
     document.getElementById('pie').innerHTML = v.pie(m.sitio);
 
     c.menu.iniciar(encabezado);
+    c.carrusel.iniciar(document.querySelector('#coincidencias .carrusel'));
     c.pantallas.iniciar(document.getElementById('app'), m.pantallas, v.pantallas);
 
     // Las secciones se crean después de cargar: se respeta el enlace con #ancla.
